@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jianchi-3ar.pages.dev/sitemap.xml

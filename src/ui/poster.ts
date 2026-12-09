@@ -108,7 +108,7 @@ export function generateBattlePosterDataUrl(params: {
 
   ctx.fillStyle = '#cbd5e1';
   ctx.font = '500 16px "PingFang SC", "Microsoft YaHei", sans-serif';
-  ctx.fillText('剑池灵阵 · 竖屏横屏双拓扑同仓轻休闲合成塔防', 360, 810);
+  ctx.fillText('剑池灵阵 · 点开即玩 jianchi-3ar.pages.dev · 双拓扑合成动作塔防', 360, 810);
 
   return canvas.toDataURL('image/png');
 }

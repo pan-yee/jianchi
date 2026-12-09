@@ -1,0 +1,20 @@
+{
+  "name": "剑池灵阵 · Jianchi Spirit Forge TD",
+  "short_name": "剑池灵阵",
+  "description": "江南青玉国风休闲合成动作塔防 · PC / 手机横竖屏双拓扑 · 实时手感实验室",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#c8e4df",
+  "theme_color": "#0f766e",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "./assets/cover-jianchi.jpg",
+      "sizes": "1280x720",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
