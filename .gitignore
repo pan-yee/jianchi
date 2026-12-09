@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-wechat/
+release/
+.netlify/
+.wrangler/
+.DS_Store
+*.log

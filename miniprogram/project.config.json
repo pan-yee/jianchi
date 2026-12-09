@@ -1,0 +1,14 @@
+{
+  "description": "剑池灵阵 · 微信休闲合成动作塔防小游戏包体配置",
+  "setting": {
+    "urlCheck": true,
+    "es6": true,
+    "enhance": true,
+    "postcss": false,
+    "minified": true
+  },
+  "compileType": "game",
+  "libVersion": "3.5.0",
+  "appid": "touristappid",
+  "projectname": "jianchi-spirit-forge-td"
+}
